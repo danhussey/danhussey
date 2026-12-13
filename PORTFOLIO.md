@@ -1,14 +1,18 @@
 # Portfolio Index
 
-The first section contains the strongest current evidence for research-engineering roles. Secondary projects are retained below so the index shows breadth without making older or less controlled work look equivalent to the main portfolio.
+### [I Dropped a Neural Net](https://github.com/danhussey/dropped-neural-net)
+
+I reconstructed a shuffled neural network from 97 pieces. Cosine similarity identified 48 layer pairs, then simulated annealing searched for their order. The [walkthrough](https://github.com/danhussey/dropped-neural-net/blob/main/write-up.md) explains the search. The replay starts from a saved intermediate order and checks the final permutation against Jane Street’s published hash.
 
 ## Selected scientific and machine-learning research
 
-### [Constrained Compound Prioritization: Compliance vs. Utility](https://github.com/danhussey/specguard_chem_v2)
+### [Constrained Compound Prioritization: Compliance vs. Utility](https://github.com/danhussey/constrained-compound-prioritisation)
 
 A 50-card CARA/ChEMBL audit that separates rule compliance from hidden retrospective utility. The repository includes frozen decision cards, RDKit validators, random/rule/similarity/QSAR/LLM baselines, replay controls, bootstrap comparisons, and public result artifacts.
 
-**Finding:** guarded systems achieved full post-repair compliance and beat rule/similarity baselines, while linear SVR remained stronger by 3.19 feasible-utility points (95% CI 1.94–4.69). [Read the result snapshot.](https://github.com/danhussey/specguard_chem_v2/blob/main/paper/CARA_LO_PAPER_50_RESULTS.md)
+**Finding:** guarded systems achieved full post-repair compliance and beat rule/similarity baselines, while linear SVR remained stronger by 3.19 feasible-utility points (95% CI 1.94–4.69). [Read the result snapshot.](https://github.com/danhussey/constrained-compound-prioritisation/blob/main/paper/CARA_LO_PAPER_50_RESULTS.md)
+
+**Related work.** The [91-task MD benchmark](https://github.com/danhussey/md-compound-prioritisation) has a separate frozen dataset and [reproduction script](https://github.com/danhussey/md-compound-prioritisation/blob/main/reproduce.py). It reruns conventional methods, scores the saved language-model selections and checks paired bootstrap results against the report. The figures above refer to the 50-card study.
 
 ### [Endpoint-Gradient Subspaces in Language Models](https://github.com/danhussey/endpoint-spaces)
 
