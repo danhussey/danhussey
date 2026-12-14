@@ -12,12 +12,12 @@ I build reproducible ML benchmarks and research pipelines across molecular decis
 4. **[Action Chunking for Closed-Loop Robot Imitation](https://github.com/danhussey/act_implementation)** — Implemented state- and image-based ACT policies with robosuite rollouts; final checkpoints reached 18/20 Can and 17/20 vision-Lift successes, exposing validation loss as a poor policy selector in these pilots.
 5. **[Raman Spectral Triage for Neuro-Oncology Drugs](https://github.com/danhussey/raman-feasability)** — Built an auditable signal-processing pipeline for screening drug/matrix spectral separability; the first-pass analysis prioritized temozolomide for controlled spike-in testing while flagging the limits of digitized public spectra.
 
-The longer [portfolio index](PORTFOLIO.md) includes evaluation frameworks and production systems.
+The longer [portfolio index](PORTFOLIO.md) includes evaluation frameworks and software systems.
 
-## Production systems
+## Software systems
 
-- **[Senvaro](https://senvaro.com/demo)** — Privacy-first clinical documentation with browser recording, local or Australia-hosted transcription and note generation, authentication, audit trails, observability, and end-to-end testing. The repository is private.
 - **[Fact Checker](https://github.com/danhussey/fact-checker)** — Real-time claim extraction and verification for noisy live speech, with structured outputs, duplicate suppression, diagnostics, and an offline evaluation scaffold.
+- **[Senvaro](https://senvaro.com/)** *(archived prototype, [demo](https://senvaro.com/demo))* — Clinical documentation prototype for Australian general practice with browser recording, local Chrome (Parakeet 0.6B) or Australian Azure transcription, Key Vault envelope encryption, startup-enforced AU residency guards, TOTP MFA, audit trails, and end-to-end tests. Backend decommissioned; repository is private.
 
 ## Writing
 

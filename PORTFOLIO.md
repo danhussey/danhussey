@@ -46,9 +46,9 @@ An auditable Python CLI and reporting pipeline for screening whether drug spectr
 - **[Fact Checker](https://github.com/danhussey/fact-checker)** — Streaming claim extraction and verification from noisy speech, with structured outputs, diagnostics, rate limiting, and an offline adversarial-transcript scaffold.
 - **[Transport NSW MCP](https://github.com/danhussey/transportnsw-mcp)** — A small, concrete tool-use surface for real-time public-transport data.
 
-## Production systems
+## Software systems
 
-- **[Senvaro](https://senvaro.com/demo)** — Private clinical-documentation system with browser recording, local or Australia-hosted speech/note generation, authentication, audit trails, observability, and automated testing.
+- **[Senvaro](https://senvaro.com/)** *(archived prototype, [demo](https://senvaro.com/demo))* — Private clinical-documentation prototype with browser recording, local Chrome (Parakeet 0.6B) or Australian Azure speech/note generation, Key Vault envelope encryption, startup-enforced AU residency guards, TOTP MFA, audit trails, and automated Playwright/contract testing. Backend decommissioned.
 - **Professional forecasting and data systems** — Multi-horizon ticket-demand forecasting, Azure/Databricks data pipelines, reporting systems, and retrieval-grounded LLM implementation work.
 
 ## Archival work
